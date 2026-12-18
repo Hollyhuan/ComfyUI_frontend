@@ -189,6 +189,7 @@
     "attachmentNamesOverflow": "{names} ועוד {count}",
     "attachmentTooLarge": "{name} גדול מ-{limit}",
     "attachmentTypeNotAccepted": "{name} אינו מסוג קובץ שהסוכן מקבל | {name} אינם מסוגי קבצים שהסוכן מקבל",
+    "attachmentUnreadable": "{name} לא ניתן לקריאה. שמרו אותו במכשיר שלכם ולאחר מכן צרפו אותו שוב.",
     "attachmentUnsupportedType": "{name} אינו מסוג קובץ שהסוכן מקבל. הסירו אותו ונסו קובץ אחר.",
     "attachmentUploadFailed": "לא ניתן היה להעלות את {name}",
     "attachmentsAlreadyAdded": "{name} כבר נמצא במגש הנכסים | דולגו על {count} נכסים כפולים",
@@ -1012,6 +1013,7 @@
       "contactSupport": "כדי למחוק את חשבונך, אנא פנה אל {email}",
       "deletedMessage": "ניתקנו אותך והתחלנו למחוק את הנתונים שלך. לא ניתן להתחבר שוב לחשבון זה.",
       "deletedTitle": "החשבון שלך נמצא בתהליך מחיקה",
+      "desktopApp": "אין אפשרות למחוק את החשבון שלך מיישום שולחן העבודה. פתחו את cloud.comfy.org בדפדפן האינטרנט שלכם, התחברו ולאחר מכן עברו אל הגדרות, חשבון.",
       "emailMismatch": "כתובת דוא\"ל זו אינה תואמת לחשבון שלך.",
       "failed": "לא הצלחנו למחוק את החשבון שלך",
       "irreversible": "לא ניתן לבטל פעולה זו.",
@@ -1990,6 +1992,7 @@
     "RESOLUTION_PREVIEW": "RESOLUTION_PREVIEW",
     "RETARGET_TASK_ID": "RETARGET_TASK_ID",
     "RIG_TASK_ID": "RIG_TASK_ID",
+    "RODIN_TASK_ID": "RODIN_TASK_ID",
     "RUNWAY_ALEPH2_KEYFRAME": "RUNWAY_ALEPH2_KEYFRAME",
     "RUNWAY_ALEPH2_PROMPT_IMAGE": "RUNWAY_ALEPH2_PROMPT_IMAGE",
     "SAM3D_BODY_MODEL": "SAM3D_BODY_MODEL",
@@ -4386,6 +4389,7 @@
     "Contact Support": "יצירת קשר עם התמיכה",
     "Convert Outputs of Selected Nodes to Named Links": "המרת הפלטים של הצמתים שנבחרו לקישורים בעלי שם",
     "Convert Selection to Subgraph": "המרת הבחירה לתת-גרף",
+    "Convert Set/Get Nodes to Named Links": "המרת צמתי Set/Get לקישורים בעלי שם",
     "Copy": "העתקה",
     "Custom Nodes (Legacy)": "צמתים מותאמים (גרסה ישנה)",
     "Custom Nodes Manager": "מנהל הצמתים המותאמים",
@@ -5265,6 +5269,7 @@
   },
   "projects": {
     "assetOpenError": "לא ניתן לפתוח פריט זה",
+    "assetsVisibilityNotice": "כל מי שיש לו גישה לפרויקט זה יכול לראות מדיה שהועלתה או נוצרה כאן.",
     "copy": {
       "copied": "הועתק אל {project}",
       "copiedDescription": "{name} נמצא כעת ב-{project}. המקור לא השתנה.",
@@ -5287,6 +5292,7 @@
       "title": "העתקה לפרויקט"
     },
     "create": {
+      "buildNotAdded": "הפרויקט נוצר, אך לא ניתן היה להוסיף את הבנייה המותאמת אישית.",
       "created": "הפרויקט נוצר",
       "submit": "יצירת פרויקט",
       "switchFailed": "הפרויקט שלכם מוכן, אך לא הצלחנו לעבור אליו. בחרו אותו מתפריט הפרויקטים שבראש המסך.",
@@ -5313,13 +5319,20 @@
       "unknown": "משהו השתבש. נסה שוב."
     },
     "form": {
+      "customBuild": "בנייה מותאמת אישית",
+      "customBuildAdd": "הוספת בנייה מותאמת אישית",
+      "customBuildCloudHint": "אופציונלי. הרצות יכולות להשתמש ב-Comfy Cloud או בבנייה של פרויקט זה.",
+      "customBuildOwnHint": "הרצות בפרויקט זה משתמשות רק בבניות שלו. הוסיפו אחת כעת, או מאוחר יותר מתוך Deploy.",
+      "customBuildPending": "בנייה מותאמת אישית תתווסף לאחר יצירת הפרויקט.",
+      "customBuildRemove": "הסרה",
+      "customBuildRemoveLabel": "הסרת בנייה מותאמת אישית",
       "description": "תיאור",
       "descriptionPlaceholder": "למה מיועד פרויקט זה?",
       "members": "חברים",
       "name": "שם",
       "namePlaceholder": "ללא כותרת",
       "runOn": "הפעלה ב־",
-      "runOnOwn": "מחשבים בבעלותך בלבד",
+      "runOnOwn": "רק בניות שנוספו לפרויקט זה",
       "runOnShared": "Comfy Cloud",
       "untitledDefault": "ללא כותרת {number}",
       "workspace": "סביבת עבודה"
@@ -5343,7 +5356,7 @@
       "invite": "הזמנה",
       "noMatches": "לא נמצאו חברים תואמים",
       "owner": "בעלים",
-      "ownersSeeOutputs": "בעלי סביבת העבודה יכולים לראות את הפלטים של חברי סביבת העבודה.",
+      "ownersSeeOutputs": "בעלי סביבת העבודה יכולים לראות נכסי פרויקט.",
       "remove": "הסרת {name}",
       "roleFor": "תפקיד עבור {name}",
       "roles": {
@@ -5485,7 +5498,7 @@
   },
   "rightSidePanel": {
     "addFavorite": "הוספה למועדפים",
-    "addMissingItems": "הוסף פריטים חסרים ל-Build",
+    "addMissingItems": "הוספת הפריטים החסרים לבנייה",
     "addMissingModelsToBuild": "הוסף את המודלים החסרים לבנייה",
     "addModelsToBuild": "הוסיפו את המודלים האלה ל-{build}.",
     "addModelsToDeploymentBuild": "הוסיפו את המודלים האלה לגרסת הבנייה של {deployment}.",
@@ -5883,6 +5896,9 @@
     "title": "מפעיל את ComfyUI",
     "troubleshoot": "פתרון בעיות"
   },
+  "setGetConversion": {
+    "convertAll": "המרת צמתי Set/Get לקישורים בעלי שם"
+  },
   "settingsCategories": {
     "3D": "תלת-ממד",
     "3DViewer": "מציג תלת-ממד",
@@ -5987,6 +6003,7 @@
     "loadingTitle": "שיתוף תהליך עבודה",
     "mediaLabel": "{count} קובץ מדיה | {count} קובצי מדיה",
     "modelsLabel": "{count} מודל | {count} מודלים",
+    "noSavedVersion": "לתהליך עבודה זה אין גרסה שמורה. השתמשו באפשרות שמירה בשם כדי לשמור אותו תחת שם חדש, ולאחר מכן נסו שוב.",
     "privateAssetsDescription": "תהליך העבודה שלך מכיל מודלים ו/או קובצי מדיה פרטיים",
     "publishToHubTab": "פרסום",
     "publishedOn": "פורסם בתאריך {date}",
@@ -6203,6 +6220,8 @@
       "dirtyClose": "הקבצים שלמטה שונו. האם ברצונך לשמור אותם לפני הסגירה?",
       "dirtyCloseAnyway": "סגור בכל זאת",
       "dirtyCloseHint": "החזק Shift כדי לסגור ללא בקשת אישור",
+      "dirtyCloseReadOnly": "אין לך הרשאה לשמור שינויים בקבצים שלהלן. סגירה תבטל את השינויים שלא נשמרו.",
+      "dirtyCloseReadOnlyTitle": "לסגור בלי לשמור?",
       "dirtyCloseTitle": "לשמור את השינויים?",
       "renamedButBookmarksNotUpdated": "שם תהליך העבודה שונה, אך לא ניתן היה לעדכן את הסימניות שלך",
       "status": {
@@ -7376,6 +7395,13 @@
         "body": "אמצעי התשלום שלך נדחה 3 פעמים ברצף. עדכנו את אמצעי התשלום ולאחר מכן הפעילו מחדש טעינה אוטומטית.",
         "title": "הטעינה האוטומטית כובתה"
       },
+      "billingAddress": {
+        "action": "עדכון כתובת חיוב",
+        "body": "נדרשת כתובת חיוב תקפה כדי לחשב את המס בחשבונית הבאה שלך.",
+        "openFailed": "לא ניתן היה לפתוח את פרופיל החיוב שלך. יש לנסות שוב.",
+        "title": "עדכון כתובת החיוב שלך",
+        "updated": "כתובת החיוב שלך עודכנה."
+      },
       "ending": {
         "body": "לא תחויב שוב. לחברים תישמר גישה מלאה עד אז. חדש את התוכנית שלך כדי לשמור על הקרדיטים המשותפים של הצוות.",
         "contactSales": "יצירת קשר עם מחלקת המכירות",
@@ -7669,6 +7695,7 @@
     },
     "inviteMember": "הזמנת חבר",
     "inviteMemberDialog": {
+      "alreadyInvitedOrMember": "הכתובת {emails} כבר חברה או שיש לה הזמנה ממתינה. | הכתובות {emails} כבר חברות או שיש להן הזמנות ממתינות.",
       "failedCount": "לא ניתן היה לשלוח {count} הזמנה. נסה שוב. | לא ניתן היה לשלוח {count} הזמנות. נסה שוב.",
       "invalidEmailCount": "{count} כתובת דוא\"ל לא תקינה | {count} כתובות דוא\"ל לא תקינות",
       "invitedMessage": "הזמנה נשלחה אל {emails} | הזמנות נשלחו אל {emails}",

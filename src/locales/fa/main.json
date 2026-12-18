@@ -189,6 +189,7 @@
     "attachmentNamesOverflow": "{names} و {count} مورد دیگر",
     "attachmentTooLarge": "{name} بزرگ‌تر از {limit} است",
     "attachmentTypeNotAccepted": "{name} از نوع فایل‌های پذیرفته‌شده توسط عامل نیست | {name} از نوع فایل‌های پذیرفته‌شده توسط عامل نیستند",
+    "attachmentUnreadable": "{name} قابل خواندن نبود. آن را در دستگاه خود ذخیره کنید، سپس دوباره پیوست کنید.",
     "attachmentUnsupportedType": "{name} از نوع فایل‌های پذیرفته‌شده توسط عامل نیست. آن را حذف کنید و فایل دیگری را امتحان کنید.",
     "attachmentUploadFailed": "{name} بارگذاری نشد",
     "attachmentsAlreadyAdded": "{name} از قبل در سینی دارایی‌ها قرار دارد | از {count} دارایی تکراری صرف‌نظر شد",
@@ -1012,6 +1013,7 @@
       "contactSupport": "برای حذف حساب کاربری خود، لطفاً با {email} تماس بگیرید.",
       "deletedMessage": "از حسابتان خارج شدید و حذف داده‌هایتان را آغاز کردیم. دیگر نمی‌توانید وارد این حساب شوید.",
       "deletedTitle": "حساب شما در حال حذف شدن است",
+      "desktopApp": "نمی‌توانید حساب خود را از برنامهٔ دسکتاپ حذف کنید. cloud.comfy.org را در مرورگر وب خود باز کنید، وارد شوید، سپس به تنظیمات و حساب کاربری بروید.",
       "emailMismatch": "این ایمیل با حساب شما مطابقت ندارد.",
       "failed": "نتوانستیم حساب شما را حذف کنیم",
       "irreversible": "این عمل قابل بازگشت نیست.",
@@ -1990,6 +1992,7 @@
     "RESOLUTION_PREVIEW": "RESOLUTION_PREVIEW",
     "RETARGET_TASK_ID": "شناسه وظیفه Retarget",
     "RIG_TASK_ID": "شناسه وظیفه Rig",
+    "RODIN_TASK_ID": "RODIN_TASK_ID",
     "RUNWAY_ALEPH2_KEYFRAME": "RUNWAY_ALEPH2_KEYFRAME",
     "RUNWAY_ALEPH2_PROMPT_IMAGE": "RUNWAY_ALEPH2_PROMPT_IMAGE",
     "SAM3D_BODY_MODEL": "SAM3D_BODY_MODEL",
@@ -4386,6 +4389,7 @@
     "Contact Support": "تماس با پشتیبانی",
     "Convert Outputs of Selected Nodes to Named Links": "تبدیل خروجی‌های nodeهای انتخاب‌شده به پیوندهای نام‌دار",
     "Convert Selection to Subgraph": "تبدیل انتخاب به Subgraph",
+    "Convert Set/Get Nodes to Named Links": "تبدیل نودهای Set/Get به پیوندهای نام‌دار",
     "Copy": "کپی",
     "Custom Nodes (Legacy)": "Custom Nodes (قدیمی)",
     "Custom Nodes Manager": "مدیر Custom Nodes",
@@ -5265,6 +5269,7 @@
   },
   "projects": {
     "assetOpenError": "این مورد باز نشد",
+    "assetsVisibilityNotice": "همهٔ افرادی که به این پروژه دسترسی دارند می‌توانند رسانه‌های بارگذاری‌شده یا تولیدشده در اینجا را ببینند.",
     "copy": {
       "copied": "در {project} کپی شد",
       "copiedDescription": "{name} اکنون در {project} است. نسخهٔ اصلی بدون تغییر است.",
@@ -5287,6 +5292,7 @@
       "title": "کپی به پروژه"
     },
     "create": {
+      "buildNotAdded": "پروژه ایجاد شد، اما ساخت سفارشی اضافه نشد.",
       "created": "پروژه ایجاد شد",
       "submit": "ایجاد پروژه",
       "switchFailed": "پروژهٔ شما آماده است، اما نتوانستیم به آن جابه‌جا شویم. آن را از منوی پروژه در بالا انتخاب کنید.",
@@ -5313,13 +5319,20 @@
       "unknown": "مشکلی پیش آمد. دوباره تلاش کنید."
     },
     "form": {
+      "customBuild": "ساخت سفارشی",
+      "customBuildAdd": "یک ساخت سفارشی اضافه کنید",
+      "customBuildCloudHint": "اختیاری است. اجراها می‌توانند از Comfy Cloud یا ساخت سفارشی این پروژه استفاده کنند.",
+      "customBuildOwnHint": "اجراها در این پروژه فقط از ساخت‌های خود آن استفاده می‌کنند. اکنون یکی اضافه کنید، یا بعداً از بخش استقرار.",
+      "customBuildPending": "پس از ایجاد پروژه، یک ساخت سفارشی اضافه خواهد شد.",
+      "customBuildRemove": "حذف",
+      "customBuildRemoveLabel": "حذف ساخت سفارشی",
       "description": "توضیحات",
       "descriptionPlaceholder": "این پروژه برای چیست؟",
       "members": "اعضا",
       "name": "نام",
       "namePlaceholder": "بدون عنوان",
       "runOn": "اجرا در",
-      "runOnOwn": "فقط دستگاه‌های خودتان",
+      "runOnOwn": "فقط ساخت‌های اضافه‌شده به این پروژه",
       "runOnShared": "Comfy Cloud",
       "untitledDefault": "بدون عنوان {number}",
       "workspace": "workspace"
@@ -5343,7 +5356,7 @@
       "invite": "دعوت",
       "noMatches": "عضو منطبقی یافت نشد",
       "owner": "مالک",
-      "ownersSeeOutputs": "مالکان workspace می‌توانند خروجی‌های اعضا را ببینند.",
+      "ownersSeeOutputs": "مالکان فضای کاری می‌توانند دارایی‌های پروژه را ببینند.",
       "remove": "حذف {name}",
       "roleFor": "نقش {name}",
       "roles": {
@@ -5485,7 +5498,7 @@
   },
   "rightSidePanel": {
     "addFavorite": "افزودن به علاقه‌مندی‌ها",
-    "addMissingItems": "موارد مفقود را به بیلد اضافه کنید",
+    "addMissingItems": "موارد مفقود را به ساخت اضافه کنید",
     "addMissingModelsToBuild": "افزودن مدل‌های مفقود به build",
     "addModelsToBuild": "این مدل‌ها را به {build} اضافه کنید.",
     "addModelsToDeploymentBuild": "این مدل‌ها را به بیلدِ {deployment} اضافه کنید.",
@@ -5883,6 +5896,9 @@
     "title": "در حال شروع ComfyUI",
     "troubleshoot": "عیب‌یابی"
   },
+  "setGetConversion": {
+    "convertAll": "تبدیل نودهای Set/Get به پیوندهای نام‌دار"
+  },
   "settingsCategories": {
     "3D": "سه‌بعدی",
     "3DViewer": "نمایشگر سه‌بعدی",
@@ -5987,6 +6003,7 @@
     "loadingTitle": "اشتراک‌گذاری گردش‌کار",
     "mediaLabel": "{count} فایل رسانه‌ای | {count} فایل رسانه‌ای",
     "modelsLabel": "{count} مدل | {count} مدل",
+    "noSavedVersion": "این workflow نسخهٔ ذخیره‌شده‌ای ندارد. برای ذخیرهٔ آن با نامی جدید از «ذخیره با نام» استفاده کنید، سپس دوباره تلاش کنید.",
     "privateAssetsDescription": "گردش‌کار شما شامل مدل‌ها و/یا فایل‌های رسانه‌ای خصوصی است",
     "publishToHubTab": "انتشار",
     "publishedOn": "منتشر شده در {date}",
@@ -6203,6 +6220,8 @@
       "dirtyClose": "فایل‌های زیر تغییر کرده‌اند. آیا مایل به ذخیره آن‌ها قبل از بستن هستید؟",
       "dirtyCloseAnyway": "بستن به هر حال",
       "dirtyCloseHint": "برای بستن بدون پیام، Shift را نگه دارید",
+      "dirtyCloseReadOnly": "اجازهٔ ذخیرهٔ تغییرات فایل‌های زیر را ندارید. بستن، تغییرات ذخیره‌نشدهٔ شما را دور می‌ریزد.",
+      "dirtyCloseReadOnlyTitle": "بدون ذخیره‌سازی بسته شود؟",
       "dirtyCloseTitle": "ذخیره تغییرات؟",
       "renamedButBookmarksNotUpdated": "نام workflow تغییر کرد، اما نشانک‌های شما به‌روزرسانی نشدند",
       "status": {
@@ -7376,6 +7395,13 @@
         "body": "روش پرداخت شما ۳ بار پیاپی رد شد. روش پرداخت خود را به‌روزرسانی کنید، سپس افزایش خودکار اعتبار را دوباره فعال کنید.",
         "title": "افزایش خودکار اعتبار غیرفعال شد"
       },
+      "billingAddress": {
+        "action": "به‌روزرسانی نشانی صورتحساب",
+        "body": "برای محاسبهٔ مالیات در فاکتور بعدی شما، به یک نشانی صورتحساب معتبر نیاز داریم.",
+        "openFailed": "نمایهٔ صورتحساب شما باز نشد. دوباره تلاش کنید.",
+        "title": "نشانی صورتحساب خود را به‌روزرسانی کنید",
+        "updated": "نشانی صورتحساب شما به‌روزرسانی شد."
+      },
       "ending": {
         "body": "دیگر هزینه‌ای از شما دریافت نخواهد شد. اعضا تا آن زمان دسترسی کامل خواهند داشت. برای حفظ اعتبارهای مشترک تیم خود، طرح‌تان را از سر بگیرید.",
         "contactSales": "تماس با فروش",
@@ -7669,6 +7695,7 @@
     },
     "inviteMember": "دعوت عضو",
     "inviteMemberDialog": {
+      "alreadyInvitedOrMember": "{emails} از پیش عضو است یا دعوت‌نامه‌ای در انتظار دارد. | {emails} از پیش عضو هستند یا دعوت‌نامه‌هایی در انتظار دارند.",
       "failedCount": "ارسال {count} دعوت‌نامه ناموفق بود. دوباره تلاش کنید. | ارسال {count} دعوت‌نامه ناموفق بود. دوباره تلاش کنید.",
       "invalidEmailCount": "{count} آدرس ایمیل نامعتبر | {count} آدرس ایمیل نامعتبر",
       "invitedMessage": "دعوت‌نامه به {emails} ارسال شد | دعوت‌نامه‌ها به {emails} ارسال شدند",

@@ -2412,6 +2412,115 @@
       }
     }
   },
+  "ByteDanceSeed3DImageToMesh": {
+    "description": "Transforme fotos de um objeto em uma malha 3D sem textura com o ByteDance Seed3D 3.0, para impressão 3D ou como modelo base. A vista frontal é obrigatória; uma vista traseira corrige o lado que a frente não consegue mostrar.",
+    "display_name": "ByteDance Seed3D 3.0: Imagem(ns) para Malha",
+    "inputs": {
+      "control_after_generate": {
+        "name": "controle após gerar"
+      },
+      "file_format": {
+        "name": "file_format"
+      },
+      "geometry_quality": {
+        "name": "geometry_quality",
+        "tooltip": "O relevo fino da superfície começa em alta. Modelos de qualidade baixa e média têm cerca de 2 unidades de largura; os de alta ou superior, cerca de 1."
+      },
+      "geometry_quality_face_count": {
+        "name": "face_count"
+      },
+      "image_back": {
+        "name": "image_back"
+      },
+      "image_bottom": {
+        "name": "image_bottom"
+      },
+      "image_front": {
+        "name": "image_front"
+      },
+      "image_left": {
+        "name": "image_left"
+      },
+      "image_right": {
+        "name": "image_right"
+      },
+      "image_top": {
+        "name": "image_top"
+      },
+      "seed": {
+        "name": "seed",
+        "tooltip": "Seed controla se o nó deve ser executado novamente; os resultados não são determinísticos, independentemente de seed."
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "model_3d",
+        "tooltip": null
+      }
+    }
+  },
+  "ByteDanceSeed3DImageToModel": {
+    "description": "Transforme fotos de um objeto em um modelo 3D texturizado com o ByteDance Seed3D 3.0. A vista frontal é obrigatória; uma vista traseira corrige o lado que a frente não consegue mostrar.",
+    "display_name": "ByteDance Seed3D 3.0: Imagem(ns) para Modelo",
+    "inputs": {
+      "control_after_generate": {
+        "name": "controle após gerar"
+      },
+      "file_format": {
+        "name": "file_format"
+      },
+      "geometry_quality": {
+        "name": "geometry_quality",
+        "tooltip": "O relevo fino da superfície começa em alta. Modelos de qualidade baixa e média têm cerca de 2 unidades de largura; os de alta ou superior, cerca de 1."
+      },
+      "geometry_quality_face_count": {
+        "name": "face_count"
+      },
+      "image_back": {
+        "name": "image_back"
+      },
+      "image_bottom": {
+        "name": "image_bottom"
+      },
+      "image_front": {
+        "name": "image_front"
+      },
+      "image_left": {
+        "name": "image_left"
+      },
+      "image_right": {
+        "name": "image_right"
+      },
+      "image_top": {
+        "name": "image_top"
+      },
+      "seed": {
+        "name": "seed",
+        "tooltip": "Seed controla se o nó deve ser executado novamente; os resultados não são determinísticos, independentemente de seed."
+      },
+      "texture_resolution": {
+        "name": "texture_resolution"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "model_3d",
+        "tooltip": null
+      },
+      "1": {
+        "name": "base_color",
+        "tooltip": null
+      },
+      "2": {
+        "name": "metallic",
+        "tooltip": null
+      },
+      "3": {
+        "name": "roughness",
+        "tooltip": null
+      }
+    }
+  },
   "ByteDanceSeedAudio": {
     "description": "Gere fala, música, efeitos sonoros e diálogos com vários falantes a partir de um único prompt com ByteDance Seed Audio 1.0. Descreva a(s) voz(es), emoção, ambiente, música de fundo e efeitos sonoros no prompt, e inclua as falas a serem ditas. Opcionalmente, escolha uma voz predefinida integrada, clone vozes de até 3 clipes de referência (marcados com {'@'}Audio1-3 no prompt) ou derive uma voz de uma imagem de personagem. Até 2 minutos de áudio por execução. O modelo multilíngue oferece suporte a 20 idiomas e controle de tempo baseado em marcações de tempo.",
     "display_name": "ByteDance Seed Audio 1.0",
@@ -4332,6 +4441,15 @@
       },
       "conditioning_to": {
         "name": "condicionamento_para"
+      }
+    }
+  },
+  "ConditioningEmpty": {
+    "description": "Condicionamento sem um prompt, para modelos que não usam um. Não precisa de codificador de texto.",
+    "display_name": "Condicionamento vazio",
+    "outputs": {
+      "0": {
+        "tooltip": null
       }
     }
   },
@@ -8291,7 +8409,7 @@
       },
       "threshold": {
         "name": "limiar",
-        "tooltip": "`result` será verdadeiro quando a pontuação for pelo menos este valor. Imagens limpas e nítidas recebem cerca de 7 a 8; as muito danificadas, cerca de 3 a 5."
+        "tooltip": "`result` será verdadeiro quando a pontuação for pelo menos este valor. Imagens limpas e nítidas recebem cerca de 7 a 8,5; as muito danificadas, cerca de 2 a 5."
       },
       "video": {
         "name": "vídeo",
@@ -8334,7 +8452,7 @@
       },
       "threshold": {
         "name": "limiar",
-        "tooltip": "A resposta é sim quando a probabilidade de sim é pelo menos este valor. Respostas claramente sim recebem uma pontuação de cerca de 0,85 a 0,92; portanto, 0,9 ou mais rejeita muitas delas."
+        "tooltip": "A resposta será sim quando a probabilidade de sim for pelo menos este valor. Respostas claramente positivas recebem cerca de 0,97 a 0,99 com gemini-decision-2 e cerca de 0,85 a 0,92 com gemini-decision-1."
       },
       "video": {
         "name": "vídeo",
@@ -12637,6 +12755,25 @@
       }
     }
   },
+  "KandinskyImageSRScheduler": {
+    "description": "Sigmas para o Kandinsky ImageSR, que faz a amostragem em uma única etapa euler. A criatividade define o sigma inicial. Amplie a imagem com bicúbica pela escala, divida-a em blocos de 1024x1024 ou maiores com 25{'%'} de sobreposição, codifique-os com o VAE FLUX.1 e mescle os blocos decodificados com a mesma sobreposição. Blocos maiores obtêm uma pontuação um pouco maior e usam mais VRAM.",
+    "display_name": "Agendador ImageSR do Kandinsky",
+    "inputs": {
+      "creativity": {
+        "name": "criatividade",
+        "tooltip": "Valores mais altos geram mais detalhes novos. Valores fracionários interpolam entre os níveis de referência."
+      },
+      "scale": {
+        "name": "escala",
+        "tooltip": "O fator pelo qual a imagem foi ampliada; use 4 para qualquer valor maior. Valores entre 1, 2 e 4 interpolam entre os níveis de referência."
+      }
+    },
+    "outputs": {
+      "0": {
+        "tooltip": null
+      }
+    }
+  },
   "KarrasScheduler": {
     "display_name": "KarrasScheduler",
     "inputs": {
@@ -15834,11 +15971,15 @@
     }
   },
   "LtxApiVideoAlphaGen": {
-    "description": "Extraia um matte alfa em escala de cinza (o branco é o primeiro plano) que corresponda ao vídeo de entrada quadro a quadro. Use Obter Componentes de Vídeo e Imagem para Máscara para transformá-lo em uma máscara. O áudio não é mantido.",
+    "description": "Extraia uma máscara alfa em escala de cinza (o branco é o primeiro plano) que corresponda ao vídeo de entrada quadro a quadro. Máscaras opcionais selecionam o sujeito do qual extrair a máscara alfa. Use Get Video Components e Image To Mask para transformar a máscara alfa em uma máscara. O áudio não é mantido.",
     "display_name": "LTX Video AlphaGen",
     "inputs": {
       "control_after_generate": {
         "name": "controlar após gerar"
+      },
+      "mask_count": {
+        "name": "quantidade de máscaras",
+        "tooltip": "Quantas máscaras de sujeito enviar. Com 0, o LTX extrai a máscara alfa do sujeito principal. Comece com uma máscara no quadro 0; mais máscaras distribuídas pelo clipe mantêm um sujeito rápido sendo rastreado."
       },
       "seed": {
         "name": "semente",
@@ -15846,7 +15987,7 @@
       },
       "video": {
         "name": "vídeo",
-        "tooltip": "Até 10 segundos, no máximo 3840x2160 em qualquer orientação."
+        "tooltip": "No máximo 3840x2160 em qualquer orientação, com o lado curto de pelo menos 480. Até 3072 quadros em 1080p, 2800 quadros em 1440p e 720 quadros em 4K."
       }
     },
     "outputs": {
@@ -15874,6 +16015,40 @@
       "video": {
         "name": "vídeo",
         "tooltip": "A composição preliminar: o elemento já posicionado sobre a filmagem. De 20 a 60 fps, até 20 segundos, no mínimo 448x256 e no máximo 3840x2176 em qualquer orientação. Até 761 quadros em 1080p, 417 quadros em 1440p e 185 quadros em 4K."
+      }
+    },
+    "outputs": {
+      "0": {
+        "tooltip": null
+      }
+    }
+  },
+  "LtxApiVideoLayoutToRender": {
+    "description": "Renderize um layout 3D, como uma renderização em argila ou um playblast da viewport, com a aparência de uma imagem de referência. O layout define a câmera, o movimento e a temporização; a imagem de aparência se torna o primeiro quadro. Mantém o tamanho, a taxa de quadros, a quantidade de quadros e o áudio.",
+    "display_name": "Layout de vídeo LTX para renderização",
+    "inputs": {
+      "control_after_generate": {
+        "name": "controle após gerar"
+      },
+      "keyframes": {
+        "name": "quadros-chave",
+        "tooltip": "Quantos quadros renderizados adicionais do layout fixar no clipe."
+      },
+      "look": {
+        "name": "aparência",
+        "tooltip": "O primeiro quadro do layout renderizado com a aparência final, por exemplo, usando um modelo de edição de imagens. Ele é recortado centralmente para o vídeo. Uma aparência que mostra outra cena substitui o conteúdo do layout."
+      },
+      "prompt": {
+        "name": "prompt",
+        "tooltip": "Descreva a renderização. A imagem de aparência orienta o resultado, portanto o padrão funciona quando ela corresponde ao layout. Objetos nomeados aqui podem aparecer mesmo que o layout não tenha nenhum."
+      },
+      "seed": {
+        "name": "semente",
+        "tooltip": "Semente para determinar se o nó deve ser reexecutado; os resultados reais não são determinísticos, independentemente da semente."
+      },
+      "video": {
+        "name": "vídeo",
+        "tooltip": "O layout. De 20 a 60 fps, até 385 quadros, lado maior de no máximo 1920 e lado menor de pelo menos 512."
       }
     },
     "outputs": {
@@ -24272,6 +24447,76 @@
       }
     }
   },
+  "QuiverIconsNode": {
+    "description": "Gere um conjunto coeso de SVGs de ícones a partir de uma instrução de estilo compartilhada usando a Quiver AI.",
+    "display_name": "Conjunto de ícones Quiver",
+    "inputs": {
+      "colors": {
+        "name": "cores",
+        "tooltip": "Cores hexadecimais separadas por vírgula a serem usadas no conjunto, como #0f172a, #f97316. Deixe vazio para que o modelo escolha."
+      },
+      "control_after_generate": {
+        "name": "controle após gerar"
+      },
+      "fill_style": {
+        "name": "fill_style",
+        "tooltip": "Se os ícones são desenhados como contornos ou como formas preenchidas."
+      },
+      "height": {
+        "name": "altura",
+        "tooltip": "Altura da tela SVG de saída (viewBox), em unidades do usuário. Defina a largura e a altura para controlar o tamanho e a proporção da saída; deixe uma delas em 0 para permitir que o modelo escolha, o que geralmente resulta em uma tela quadrada."
+      },
+      "line_cap": {
+        "name": "line_cap",
+        "tooltip": "Como são desenhadas as extremidades abertas dos traços."
+      },
+      "model": {
+        "name": "modelo",
+        "tooltip": "Modelo para desenhar o conjunto. O Telos raciocina mais sobre a estrutura e preserva melhor os detalhes em ícones complexos, por praticamente o mesmo preço."
+      },
+      "save_style": {
+        "name": "salvar estilo",
+        "tooltip": "Peça ao Quiver para salvar o estilo desta execução e retornar seu ID, para que execuções posteriores possam expandir o conjunto. Sujeito à política de armazenamento da sua organização do Quiver."
+      },
+      "seed": {
+        "name": "semente",
+        "tooltip": "Semente para determinar se o nó deve ser executado novamente; os resultados reais não são determinísticos, independentemente da semente."
+      },
+      "stroke_width": {
+        "name": "espessura do traço",
+        "tooltip": "Largura exata do traço de cada contorno, em unidades do usuário. 0 permite que o modelo escolha."
+      },
+      "style_prompt": {
+        "name": "instrução de estilo",
+        "tooltip": "A aparência compartilhada por todos os ícones do conjunto, como espessura do traço, extremidades das linhas, cantos, cor e quantidade de detalhes a usar."
+      },
+      "style_ref": {
+        "name": "referência de estilo",
+        "tooltip": "Um ID de estilo salvo de uma execução anterior, para desenhar novos temas nesse mesmo estilo. Tem prioridade sobre a instrução de estilo, as imagens de referência e os controles de estilo abaixo."
+      },
+      "style_reference_images": {
+        "name": "imagens de referência de estilo",
+        "tooltip": "Até 14 ícones existentes dos quais copiar o estilo."
+      },
+      "subjects": {
+        "name": "temas",
+        "tooltip": "Um tema de ícone por linha, até 9. Os temas devem ser diferentes entre si; linhas em branco são ignoradas."
+      },
+      "width": {
+        "name": "largura",
+        "tooltip": "Largura da tela SVG de saída (viewBox), em unidades do usuário. Defina a largura e a altura para controlar o tamanho e a proporção da saída; deixe uma delas em 0 para permitir que o modelo escolha, o que geralmente resulta em uma tela quadrada."
+      }
+    },
+    "outputs": {
+      "0": {
+        "tooltip": "Um SVG por assunto, na ordem em que os assuntos foram listados."
+      },
+      "1": {
+        "name": "style_ref",
+        "tooltip": "O ID de estilo salvo, quando save_style solicitou um e o Quiver o salvou. Insira-o novamente em style_ref para adicionar assuntos no mesmo estilo."
+      }
+    }
+  },
   "QuiverImageToSVGNode": {
     "description": "Vetorização de uma imagem raster para SVG usando Quiver AI.",
     "display_name": "Imagem para SVG do Quiver (Legado)",
@@ -26190,6 +26435,10 @@
       "0": {
         "name": "arquivo_modelo",
         "tooltip": null
+      },
+      "1": {
+        "name": "rodin_task_id",
+        "tooltip": null
       }
     }
   },
@@ -26267,6 +26516,53 @@
       "0": {
         "name": "arquivo_modelo",
         "tooltip": null
+      },
+      "1": {
+        "name": "rodin_task_id",
+        "tooltip": null
+      }
+    }
+  },
+  "Rodin3D_PolyGen": {
+    "description": "Crie um modelo low-poly limpo a partir de imagens, texto, uma tarefa do Rodin ou um modelo 3D existente.",
+    "display_name": "Rodin 3D Low-Poly Inteligente",
+    "inputs": {
+      "control_after_generate": {
+        "name": "controle após gerar"
+      },
+      "seed": {
+        "name": "semente",
+        "tooltip": "Não é enviado ao Rodin. Altere-o para executar novamente com as mesmas entradas."
+      },
+      "source": {
+        "name": "fonte"
+      },
+      "source_face_count": {
+        "name": "face_count"
+      },
+      "source_geometry_file_format": {
+        "name": "geometry_file_format"
+      },
+      "source_material": {
+        "name": "material"
+      },
+      "source_mesh_mode": {
+        "name": "mesh_mode"
+      },
+      "source_resolution": {
+        "name": "resolução"
+      },
+      "source_texture_mode": {
+        "name": "texture_mode"
+      },
+      "source_uhd_texture": {
+        "name": "uhd_texture"
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "model_file",
+        "tooltip": null
       }
     }
   },
@@ -26294,6 +26590,44 @@
       },
       "1": {
         "name": "GLB",
+        "tooltip": null
+      }
+    }
+  },
+  "Rodin3D_Rigging": {
+    "description": "Adicione um esqueleto e pesos de skinning a um personagem ou criatura 3D, com uma animação predefinida opcional.",
+    "display_name": "Rigging 3D do Rodin",
+    "inputs": {
+      "control_after_generate": {
+        "name": "controle após gerar"
+      },
+      "model_3d": {
+        "name": "model_3d",
+        "tooltip": "Um arquivo GLB, FBX, OBJ, STL ou USDZ de um único personagem, em pé e voltado para a frente: +Y para cima e +Z para a frente, ou +Z para cima e -Y para a frente para STL. Conecte este ou rodin_task_id."
+      },
+      "rodin_task_id": {
+        "name": "rodin_task_id",
+        "tooltip": "ID da tarefa de um nó Rodin Gen-2.5. Conecte este ou model_3d."
+      },
+      "seed": {
+        "name": "semente",
+        "tooltip": "Não é enviado ao Rodin. Altere-o para executar novamente com as mesmas entradas."
+      },
+      "skeleton": {
+        "name": "esqueleto",
+        "tooltip": "auto seleciona o esqueleto mais próximo. Escolha um você mesmo para adicionar uma animação."
+      },
+      "skeleton_export_format": {
+        "name": "export_format"
+      },
+      "skinning_method": {
+        "name": "skinning_method",
+        "tooltip": "Como a superfície acompanha os ossos. Experimente o outro se algumas partes esticarem ou rasgarem."
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "model_file",
         "tooltip": null
       }
     }
@@ -29741,7 +30075,7 @@
       },
       "generate_type": {
         "name": "tipo de geração",
-        "tooltip": "Geometria retorna uma malha sem textura somente como GLB."
+        "tooltip": "Geometry retorna uma malha sem textura somente como GLB, que a saída OBJ também carrega."
       },
       "generate_type_bake_lighting": {
         "name": "iluminação pré-calculada"
@@ -29809,7 +30143,7 @@
       },
       "generate_type": {
         "name": "generate_type",
-        "tooltip": "Geometria retorna uma malha sem textura somente como GLB."
+        "tooltip": "Geometry retorna uma malha sem textura somente como GLB, que a saída OBJ também carrega."
       },
       "generate_type_bake_lighting": {
         "name": "bake_lighting"
@@ -31617,7 +31951,7 @@
       },
       "quad": {
         "name": "quad",
-        "tooltip": "Saída de malha de quads. O Tripo fornece malhas de quads como FBX, portanto o resultado chega pela saída FBX e a saída GLB permanece vazia."
+        "tooltip": "Saída de malha de quads. Tripo fornece malhas de quads como FBX."
       },
       "smart_low_poly": {
         "name": "smart_low_poly",
@@ -31657,11 +31991,11 @@
       },
       "2": {
         "name": "GLB",
-        "tooltip": "Vazio quando quad está ativado."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX quando quad está ativado; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       },
       "3": {
         "name": "FBX",
-        "tooltip": "Preenchido apenas quando quad está ativado."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX quando quad está ativado; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       }
     }
   },
@@ -31698,7 +32032,7 @@
       },
       "quad": {
         "name": "quad",
-        "tooltip": "Saída de malha quad. O Tripo fornece malhas quad como FBX, portanto o resultado chega na saída FBX e a saída GLB permanece vazia."
+        "tooltip": "Saída de malha de quads. Tripo fornece malhas de quads como FBX."
       },
       "smart_low_poly": {
         "name": "smart_low_poly",
@@ -31730,11 +32064,11 @@
       },
       "1": {
         "name": "GLB",
-        "tooltip": "Vazio quando quad está ativado."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX quando quad está ativado; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       },
       "2": {
         "name": "FBX",
-        "tooltip": "Preenchido somente quando quad está ativado."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX quando quad está ativado; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       }
     }
   },
@@ -31854,7 +32188,7 @@
       },
       "quad": {
         "name": "quad",
-        "tooltip": "Saída de malha de quads. O Tripo fornece malhas de quads como FBX, portanto o resultado chega pela saída FBX e a saída GLB permanece vazia."
+        "tooltip": "Saída de malha de quads. Tripo fornece malhas de quads como FBX."
       },
       "smart_low_poly": {
         "name": "smart_low_poly",
@@ -31890,11 +32224,11 @@
       },
       "2": {
         "name": "GLB",
-        "tooltip": "Vazio quando quad está ativado."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX quando quad está ativado; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       },
       "3": {
         "name": "FBX",
-        "tooltip": "Preenchido apenas quando quad está ativado."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX quando quad está ativado; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       }
     }
   },
@@ -32116,11 +32450,11 @@
       },
       "1": {
         "name": "GLB",
-        "tooltip": "Vazio quando quad está ativado."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX quando quad está ativado; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       },
       "2": {
         "name": "FBX",
-        "tooltip": "Preenchido somente quando quad está ativado."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX quando quad está ativado; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       }
     }
   },
@@ -32176,11 +32510,11 @@
       },
       "1": {
         "name": "GLB",
-        "tooltip": "Vazio quando quad está ativado."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX quando quad está ativado; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       },
       "2": {
         "name": "FBX",
-        "tooltip": "Preenchido apenas quando quad está ativado."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX quando quad está ativado; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       }
     }
   },
@@ -32239,11 +32573,11 @@
       },
       "1": {
         "name": "GLB",
-        "tooltip": "Vazio quando quad está ativado."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX quando quad está ativado; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       },
       "2": {
         "name": "FBX",
-        "tooltip": "Preenchido apenas quando quad está ativado."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX quando quad está ativado; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       }
     }
   },
@@ -32281,11 +32615,11 @@
       },
       "2": {
         "name": "GLB",
-        "tooltip": "Preenchido quando out_format é glb."
+        "tooltip": "O modelo em out_format. GLB e FBX correspondem ao mesmo arquivo."
       },
       "3": {
         "name": "FBX",
-        "tooltip": "Preenchido quando out_format é fbx."
+        "tooltip": "O modelo em out_format. GLB e FBX correspondem ao mesmo arquivo."
       }
     }
   },
@@ -32310,7 +32644,7 @@
       },
       "quad": {
         "name": "quad",
-        "tooltip": "Saída de malha quad. O Tripo entrega malhas quad como FBX, portanto o resultado chega na saída FBX e a saída GLB permanece vazia."
+        "tooltip": "Saída de malha de quads. Tripo fornece malhas de quads como FBX."
       }
     },
     "outputs": {
@@ -32324,11 +32658,11 @@
       },
       "2": {
         "name": "GLB",
-        "tooltip": "Vazio quando quad está ativado."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX quando quad está ativado; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       },
       "3": {
         "name": "FBX",
-        "tooltip": "Preenchido apenas quando quad está ativado."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX quando quad está ativado; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       }
     }
   },
@@ -32385,11 +32719,11 @@
       },
       "2": {
         "name": "GLB",
-        "tooltip": "Preenchido quando out_format é glb."
+        "tooltip": "O modelo em out_format. GLB e FBX correspondem ao mesmo arquivo."
       },
       "3": {
         "name": "FBX",
-        "tooltip": "Preenchido quando out_format é fbx."
+        "tooltip": "O modelo em out_format. GLB e FBX correspondem ao mesmo arquivo."
       }
     }
   },
@@ -32481,11 +32815,11 @@
       },
       "1": {
         "name": "GLB",
-        "tooltip": "Vazio quando o modelo de origem é FBX."
+        "tooltip": "O modelo no formato do modelo de origem: FBX para uma origem FBX, como uma malha de quads; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       },
       "2": {
         "name": "FBX",
-        "tooltip": "Preenchido apenas quando o modelo de origem é FBX, por exemplo, uma malha de quads."
+        "tooltip": "O modelo no formato do modelo de origem: FBX para uma origem FBX, como uma malha de quads; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       },
       "3": {
         "name": "atlas de UV",
@@ -32624,7 +32958,7 @@
       },
       "quad": {
         "name": "quad",
-        "tooltip": "Saída de malha quad. A Tripo fornece malhas quad como FBX, portanto o resultado chega à saída FBX e a saída GLB permanece vazia."
+        "tooltip": "Saída de malha de quads. Tripo fornece malhas de quads como FBX."
       },
       "smart_low_poly": {
         "name": "smart_low_poly",
@@ -32661,11 +32995,11 @@
       },
       "2": {
         "name": "GLB",
-        "tooltip": "Vazio quando quad está ativado."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX quando quad está ativado; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       },
       "3": {
         "name": "FBX",
-        "tooltip": "Preenchido apenas quando quad está ativado."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX quando quad está ativado; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       }
     }
   },
@@ -32705,7 +33039,7 @@
       },
       "quad": {
         "name": "quad",
-        "tooltip": "Saída de malha quad. O Tripo fornece malhas quad como FBX, portanto o resultado chega na saída FBX e a saída GLB permanece vazia."
+        "tooltip": "Saída de malha de quads. Tripo fornece malhas de quads como FBX."
       },
       "smart_low_poly": {
         "name": "smart_low_poly",
@@ -32734,11 +33068,11 @@
       },
       "1": {
         "name": "GLB",
-        "tooltip": "Vazio quando quad está ativado."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX quando quad está ativado; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       },
       "2": {
         "name": "FBX",
-        "tooltip": "Preenchido somente quando quad está ativado."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX quando quad está ativado; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       }
     }
   },
@@ -32797,11 +33131,11 @@
       },
       "2": {
         "name": "GLB",
-        "tooltip": "Vazio quando a fonte é uma malha de quadriláteros ou uma importação FBX."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX para malhas de quads e importações FBX; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       },
       "3": {
         "name": "FBX",
-        "tooltip": "O Tripo retorna FBX para malhas de quadriláteros e importações FBX; vazio caso contrário."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX para malhas de quads e importações FBX; caso contrário, GLB. GLB e FBX correspondem ao mesmo arquivo."
       }
     }
   },
@@ -32852,11 +33186,11 @@
       },
       "1": {
         "name": "GLB",
-        "tooltip": "Vazio quando a origem é uma malha de quads ou uma importação FBX."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX para malhas quad e importações FBX; caso contrário, GLB. GLB e FBX contêm o mesmo arquivo."
       },
       "2": {
         "name": "FBX",
-        "tooltip": "O Tripo retorna FBX para malhas de quads e importações FBX; vazio caso contrário."
+        "tooltip": "O modelo conforme retornado pelo Tripo: FBX para malhas quad e importações FBX; caso contrário, GLB. GLB e FBX contêm o mesmo arquivo."
       }
     }
   },
@@ -37010,6 +37344,35 @@
     "outputs": {
       "0": {
         "name": "malha",
+        "tooltip": null
+      }
+    }
+  },
+  "YuE2EncodeAceMusicFlashAudioCodes": {
+    "description": "Codifica códigos de áudio do ACE Music Flash Generate Music com o codificador de texto YuE2. Conecte seconds a Áudio Latent YuE2 Vazio.",
+    "display_name": "YuE2 Codificar Códigos de Áudio do ACE Music Flash",
+    "inputs": {
+      "clip": {
+        "name": "clip",
+        "tooltip": "CLIP do checkpoint YuE2."
+      },
+      "conditioning": {
+        "name": "condicionamento",
+        "tooltip": "Condicionamento do ACE Music Flash Generate Music."
+      },
+      "lyrics": {
+        "name": "letra"
+      },
+      "style": {
+        "name": "estilo"
+      }
+    },
+    "outputs": {
+      "0": {
+        "tooltip": null
+      },
+      "1": {
+        "name": "segundos",
         "tooltip": null
       }
     }

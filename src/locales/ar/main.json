@@ -189,6 +189,7 @@
     "attachmentNamesOverflow": "{names} و{count} أخرى",
     "attachmentTooLarge": "حجم {name} أكبر من {limit}",
     "attachmentTypeNotAccepted": "{name} ليس نوع ملف يقبله الوكيل | {name} ليست أنواع ملفات يقبلها الوكيل",
+    "attachmentUnreadable": "تعذرت قراءة {name}. احفظه على جهازك، ثم أرفقه مجددًا.",
     "attachmentUnsupportedType": "{name} ليس نوع ملف يقبله الوكيل. أزِله وجرّب ملفًا آخر.",
     "attachmentUploadFailed": "تعذر تحميل {name}",
     "attachmentsAlreadyAdded": "{name} موجود بالفعل في درج الأصول | تم تخطي {count} من الأصول المكررة",
@@ -1012,6 +1013,7 @@
       "contactSupport": "لحذف حسابك، يرجى التواصل مع {email}",
       "deletedMessage": "سجلنا خروجك وبدأنا حذف بياناتك. لا يمكنك تسجيل الدخول إلى هذا الحساب مرة أخرى.",
       "deletedTitle": "يجري حذف حسابك",
+      "desktopApp": "لا يمكنك حذف حسابك من تطبيق سطح المكتب. افتح cloud.comfy.org في متصفح الويب، وسجّل الدخول، ثم انتقل إلى الإعدادات، الحساب.",
       "emailMismatch": "هذا البريد الإلكتروني لا يطابق حسابك.",
       "failed": "تعذر علينا حذف حسابك",
       "irreversible": "لا يمكنك التراجع عن هذا الإجراء.",
@@ -1990,6 +1992,7 @@
     "RESOLUTION_PREVIEW": "RESOLUTION_PREVIEW",
     "RETARGET_TASK_ID": "معرّف مهمة إعادة الاستهداف",
     "RIG_TASK_ID": "معرّف مهمة الهيكل",
+    "RODIN_TASK_ID": "RODIN_TASK_ID",
     "RUNWAY_ALEPH2_KEYFRAME": "RUNWAY_ALEPH2_KEYFRAME",
     "RUNWAY_ALEPH2_PROMPT_IMAGE": "RUNWAY_ALEPH2_PROMPT_IMAGE",
     "SAM3D_BODY_MODEL": "SAM3D_BODY_MODEL",
@@ -4386,6 +4389,7 @@
     "Contact Support": "الاتصال بالدعم",
     "Convert Outputs of Selected Nodes to Named Links": "تحويل مخرجات العُقد المحددة إلى روابط مُسمّاة",
     "Convert Selection to Subgraph": "تحويل التحديد إلى رسم فرعي",
+    "Convert Set/Get Nodes to Named Links": "تحويل عُقد Set/Get إلى روابط مُسمّاة",
     "Copy": "نسخ",
     "Custom Nodes (Legacy)": "العقد المخصصة (قديم)",
     "Custom Nodes Manager": "مدير العقد المخصصة",
@@ -5265,6 +5269,7 @@
   },
   "projects": {
     "assetOpenError": "تعذر فتح هذا العنصر",
+    "assetsVisibilityNotice": "يمكن لجميع من لديهم حق الوصول إلى هذا المشروع رؤية الوسائط التي تم تحميلها أو إنشاؤها هنا.",
     "copy": {
       "copied": "تم النسخ إلى {project}",
       "copiedDescription": "{name} موجود الآن في {project}. لم يتغير الأصل.",
@@ -5287,6 +5292,7 @@
       "title": "نسخ إلى مشروع"
     },
     "create": {
+      "buildNotAdded": "تم إنشاء المشروع، لكن تعذرت إضافة البنية المخصصة.",
       "created": "تم إنشاء المشروع",
       "submit": "إنشاء مشروع",
       "switchFailed": "مشروعك جاهز، لكن تعذر علينا التبديل إليه. اختره من قائمة المشاريع في الأعلى.",
@@ -5313,13 +5319,20 @@
       "unknown": "حدث خطأ ما. حاول مرة أخرى."
     },
     "form": {
+      "customBuild": "بنية مخصصة",
+      "customBuildAdd": "إضافة بنية مخصصة",
+      "customBuildCloudHint": "اختياري. يمكن لعمليات التشغيل استخدام Comfy Cloud أو بنية هذا المشروع.",
+      "customBuildOwnHint": "تستخدم عمليات التشغيل في هذا المشروع البنى الخاصة به فقط. أضف واحدة الآن، أو لاحقًا من النشر.",
+      "customBuildPending": "ستتم إضافة بنية مخصصة بعد إنشاء المشروع.",
+      "customBuildRemove": "إزالة",
+      "customBuildRemoveLabel": "إزالة البنية المخصصة",
       "description": "الوصف",
       "descriptionPlaceholder": "ما الغرض من هذا المشروع؟",
       "members": "الأعضاء",
       "name": "الاسم",
       "namePlaceholder": "بلا عنوان",
       "runOn": "التشغيل على",
-      "runOnOwn": "الأجهزة الخاصة فقط",
+      "runOnOwn": "البنى المضافة إلى هذا المشروع فقط",
       "runOnShared": "Comfy Cloud",
       "untitledDefault": "بلا عنوان {number}",
       "workspace": "مساحة العمل"
@@ -5343,7 +5356,7 @@
       "invite": "دعوة",
       "noMatches": "لا توجد أعضاء مطابقة",
       "owner": "المالك",
-      "ownersSeeOutputs": "يمكن لمالكي مساحة العمل رؤية مخرجات الأعضاء.",
+      "ownersSeeOutputs": "يمكن لمالكي مساحة العمل رؤية أصول المشروع.",
       "remove": "إزالة {name}",
       "roleFor": "دور {name}",
       "roles": {
@@ -5485,7 +5498,7 @@
   },
   "rightSidePanel": {
     "addFavorite": "إضافة إلى المفضلة",
-    "addMissingItems": "إضافة العناصر المفقودة إلى البناء",
+    "addMissingItems": "أضف العناصر المفقودة إلى البنية",
     "addMissingModelsToBuild": "أضف النماذج المفقودة إلى البناء",
     "addModelsToBuild": "أضف هذه النماذج إلى {build}.",
     "addModelsToDeploymentBuild": "أضف هذه النماذج إلى بنية {deployment}.",
@@ -5883,6 +5896,9 @@
     "title": "جارٍ بدء ComfyUI",
     "troubleshoot": "استكشاف الأخطاء"
   },
+  "setGetConversion": {
+    "convertAll": "تحويل عُقد Set/Get إلى روابط مُسمّاة"
+  },
   "settingsCategories": {
     "3D": "ثلاثي الأبعاد",
     "3DViewer": "عارض ثلاثي الأبعاد",
@@ -5987,6 +6003,7 @@
     "loadingTitle": "مشاركة سير العمل",
     "mediaLabel": "{count} ملف وسائط | {count} ملفات وسائط",
     "modelsLabel": "{count} نموذج | {count} نماذج",
+    "noSavedVersion": "لا توجد نسخة محفوظة من سير العمل هذا. استخدم «حفظ باسم» لحفظه باسم جديد، ثم حاول مرة أخرى.",
     "privateAssetsDescription": "يحتوي سير العمل الخاص بك على نماذج و/أو ملفات وسائط خاصة",
     "publishToHubTab": "نشر",
     "publishedOn": "تم النشر في {date}",
@@ -6203,6 +6220,8 @@
       "dirtyClose": "تم تعديل الملفات أدناه. هل تريد حفظها قبل الإغلاق؟",
       "dirtyCloseAnyway": "إغلاق على أي حال",
       "dirtyCloseHint": "اضغط Shift للإغلاق بدون تنبيه",
+      "dirtyCloseReadOnly": "ليس لديك إذن لحفظ التغييرات في الملفات أدناه. سيؤدي الإغلاق إلى تجاهل تغييراتك غير المحفوظة.",
+      "dirtyCloseReadOnlyTitle": "هل تريد الإغلاق دون حفظ؟",
       "dirtyCloseTitle": "حفظ التغييرات؟",
       "renamedButBookmarksNotUpdated": "تمت إعادة تسمية سير العمل، لكن تعذر تحديث إشاراتك المرجعية",
       "status": {
@@ -7376,6 +7395,13 @@
         "body": "تم رفض طريقة الدفع الخاصة بك 3 مرات متتالية. حدّث طريقة الدفع، ثم فعّل الشحن التلقائي للرصيد مرة أخرى.",
         "title": "تم إيقاف التعبئة التلقائية"
       },
+      "billingAddress": {
+        "action": "تحديث عنوان الفوترة",
+        "body": "نحتاج إلى عنوان فوترة صالح لحساب الضريبة في فاتورتك التالية.",
+        "openFailed": "تعذر فتح ملف الفوترة الخاص بك. حاول مرة أخرى.",
+        "title": "تحديث عنوان الفوترة",
+        "updated": "تم تحديث عنوان الفوترة الخاص بك."
+      },
       "ending": {
         "body": "لن يتم تحصيل رسوم منك مرة أخرى. يحتفظ الأعضاء بإمكانية الوصول الكاملة حتى ذلك الحين. استأنف خطتك للاحتفاظ بأرصدة فريقك المشتركة.",
         "contactSales": "التواصل مع المبيعات",
@@ -7669,6 +7695,7 @@
     },
     "inviteMember": "دعوة عضو",
     "inviteMemberDialog": {
+      "alreadyInvitedOrMember": "{emails} عضو بالفعل أو لديه دعوة معلّقة. | {emails} أعضاء بالفعل أو لديهم دعوات معلّقة.",
       "failedCount": "تعذر إرسال {count} دعوة. حاول مرة أخرى. | تعذر إرسال {count} دعوات. حاول مرة أخرى.",
       "invalidEmailCount": "{count} عنوان بريد إلكتروني غير صالح | {count} عناوين بريد إلكتروني غير صالحة",
       "invitedMessage": "تم إرسال دعوة إلى {emails} | تم إرسال دعوات إلى {emails}",

@@ -189,6 +189,7 @@
     "attachmentNamesOverflow": "{names} et {count} autres",
     "attachmentTooLarge": "{name} dépasse {limit}",
     "attachmentTypeNotAccepted": "{name} n’est pas un type de fichier accepté par l’agent | {name} ne sont pas des types de fichiers acceptés par l’agent",
+    "attachmentUnreadable": "{name} n’a pas pu être lu. Enregistrez-le sur votre appareil, puis joignez-le à nouveau.",
     "attachmentUnsupportedType": "{name} n’est pas un type de fichier accepté par l’agent. Supprimez-le et essayez un autre fichier.",
     "attachmentUploadFailed": "Impossible d’importer {name}",
     "attachmentsAlreadyAdded": "{name} se trouve déjà dans le plateau de ressources | {count} ressources en double ignorées",
@@ -1012,6 +1013,7 @@
       "contactSupport": "Pour supprimer votre compte, veuillez contacter {email}",
       "deletedMessage": "Nous vous avons déconnecté et avons commencé à supprimer vos données. Vous ne pouvez plus vous connecter à ce compte.",
       "deletedTitle": "Votre compte est en cours de suppression",
+      "desktopApp": "Vous ne pouvez pas supprimer votre compte depuis l’application de bureau. Ouvrez cloud.comfy.org dans votre navigateur web, connectez-vous, puis accédez à Paramètres, Compte.",
       "emailMismatch": "Cette adresse e-mail ne correspond pas à votre compte.",
       "failed": "Nous n’avons pas pu supprimer votre compte",
       "irreversible": "Cette action est irréversible.",
@@ -1990,6 +1992,7 @@
     "RESOLUTION_PREVIEW": "RESOLUTION_PREVIEW",
     "RETARGET_TASK_ID": "ID_TÂCHE_RETARGET",
     "RIG_TASK_ID": "ID_TÂCHE_RIG",
+    "RODIN_TASK_ID": "RODIN_TASK_ID",
     "RUNWAY_ALEPH2_KEYFRAME": "RUNWAY_ALEPH2_KEYFRAME",
     "RUNWAY_ALEPH2_PROMPT_IMAGE": "RUNWAY_ALEPH2_PROMPT_IMAGE",
     "SAM3D_BODY_MODEL": "SAM3D_BODY_MODEL",
@@ -4386,6 +4389,7 @@
     "Contact Support": "Contacter le support",
     "Convert Outputs of Selected Nodes to Named Links": "Convertir les sorties des nœuds sélectionnés en liens nommés",
     "Convert Selection to Subgraph": "Convertir la sélection en sous-graphe",
+    "Convert Set/Get Nodes to Named Links": "Convertir les nœuds Set/Get en liens nommés",
     "Copy": "Copier",
     "Custom Nodes (Legacy)": "Nœuds personnalisés (héritage)",
     "Custom Nodes Manager": "Gestionnaire de Nœuds Personnalisés",
@@ -5265,6 +5269,7 @@
   },
   "projects": {
     "assetOpenError": "Impossible d’ouvrir cet élément",
+    "assetsVisibilityNotice": "Toutes les personnes ayant accès à ce projet peuvent voir les médias téléversés ou générés ici.",
     "copy": {
       "copied": "Copié dans {project}",
       "copiedDescription": "{name} se trouve maintenant dans {project}. L’original n’a pas été modifié.",
@@ -5287,6 +5292,7 @@
       "title": "Copier vers un projet"
     },
     "create": {
+      "buildNotAdded": "Projet créé, mais la build personnalisée n’a pas pu être ajoutée.",
       "created": "Projet créé",
       "submit": "Créer un projet",
       "switchFailed": "Votre projet est prêt, mais nous n’avons pas pu y accéder. Sélectionnez-le dans le menu des projets en haut.",
@@ -5313,13 +5319,20 @@
       "unknown": "Un problème est survenu. Réessayez."
     },
     "form": {
+      "customBuild": "Build personnalisée",
+      "customBuildAdd": "Ajouter une build personnalisée",
+      "customBuildCloudHint": "Facultatif. Les exécutions peuvent utiliser Comfy Cloud ou la build de ce projet.",
+      "customBuildOwnHint": "Les exécutions de ce projet utilisent uniquement les builds de ce projet. Ajoutez-en une maintenant ou plus tard depuis Déployer.",
+      "customBuildPending": "Une build personnalisée sera ajoutée après la création du projet.",
+      "customBuildRemove": "Supprimer",
+      "customBuildRemoveLabel": "Supprimer la build personnalisée",
       "description": "Description",
       "descriptionPlaceholder": "À quoi sert ce projet ?",
       "members": "Membres",
       "name": "Nom",
       "namePlaceholder": "Sans titre",
       "runOn": "Exécuter sur",
-      "runOnOwn": "Uniquement sur vos propres machines",
+      "runOnOwn": "Uniquement les builds ajoutées à ce projet",
       "runOnShared": "Comfy Cloud",
       "untitledDefault": "Sans titre {number}",
       "workspace": "Espace de travail"
@@ -5343,7 +5356,7 @@
       "invite": "Inviter",
       "noMatches": "Aucun membre correspondant",
       "owner": "Propriétaire",
-      "ownersSeeOutputs": "Les propriétaires de l’espace de travail peuvent voir les résultats des membres.",
+      "ownersSeeOutputs": "Les propriétaires de l’espace de travail peuvent voir les ressources du projet.",
       "remove": "Retirer {name}",
       "roleFor": "Rôle de {name}",
       "roles": {
@@ -5485,7 +5498,7 @@
   },
   "rightSidePanel": {
     "addFavorite": "Favori",
-    "addMissingItems": "Ajouter les éléments manquants au build",
+    "addMissingItems": "Ajouter les éléments manquants à la build",
     "addMissingModelsToBuild": "Ajouter les modèles manquants à la compilation",
     "addModelsToBuild": "Ajoutez ces modèles à {build}.",
     "addModelsToDeploymentBuild": "Ajoutez ces modèles à la build de {deployment}.",
@@ -5883,6 +5896,9 @@
     "title": "Démarrage de ComfyUI",
     "troubleshoot": "Dépannage"
   },
+  "setGetConversion": {
+    "convertAll": "Convertir les nœuds Set/Get en liens nommés"
+  },
   "settingsCategories": {
     "3D": "3D",
     "3DViewer": "3DViewer",
@@ -5987,6 +6003,7 @@
     "loadingTitle": "Partager le workflow",
     "mediaLabel": "{count} fichier média | {count} fichiers médias",
     "modelsLabel": "{count} modèle | {count} modèles",
+    "noSavedVersion": "Ce workflow n’a aucune version enregistrée. Utilisez Enregistrer sous pour l’enregistrer sous un nouveau nom, puis réessayez.",
     "privateAssetsDescription": "Votre workflow contient des modèles et/ou fichiers médias privés",
     "publishToHubTab": "Publier",
     "publishedOn": "Publié le {date}",
@@ -6203,6 +6220,8 @@
       "dirtyClose": "Les fichiers ci-dessous ont été modifiés. Souhaitez-vous les enregistrer avant de fermer ?",
       "dirtyCloseAnyway": "Fermer quand même",
       "dirtyCloseHint": "Maintenez Shift pour fermer sans invite",
+      "dirtyCloseReadOnly": "Vous n’avez pas l’autorisation d’enregistrer les modifications apportées aux fichiers ci-dessous. La fermeture supprimera vos modifications non enregistrées.",
+      "dirtyCloseReadOnlyTitle": "Fermer sans enregistrer ?",
       "dirtyCloseTitle": "Enregistrer les modifications ?",
       "renamedButBookmarksNotUpdated": "Workflow renommé, mais vos favoris n’ont pas pu être mis à jour",
       "status": {
@@ -7376,6 +7395,13 @@
         "body": "Votre mode de paiement a été refusé 3 fois de suite. Mettez à jour votre mode de paiement, puis réactivez la recharge automatique.",
         "title": "Recharge automatique désactivée"
       },
+      "billingAddress": {
+        "action": "Mettre à jour l’adresse de facturation",
+        "body": "Nous avons besoin d’une adresse de facturation valide pour calculer les taxes sur votre prochaine facture.",
+        "openFailed": "Impossible d’ouvrir votre profil de facturation. Réessayez.",
+        "title": "Mettre à jour votre adresse de facturation",
+        "updated": "Votre adresse de facturation a été mise à jour."
+      },
       "ending": {
         "body": "Vous ne serez plus facturé. Les membres conservent un accès complet jusque-là. Reprenez votre abonnement pour conserver les crédits partagés de votre équipe.",
         "contactSales": "Contacter le service commercial",
@@ -7669,6 +7695,7 @@
     },
     "inviteMember": "Inviter un membre",
     "inviteMemberDialog": {
+      "alreadyInvitedOrMember": "{emails} est déjà membre ou a une invitation en attente. | {emails} sont déjà membres ou ont des invitations en attente.",
       "failedCount": "Impossible d'envoyer {count} invitation. Réessayez. | Impossible d'envoyer {count} invitations. Réessayez.",
       "invalidEmailCount": "{count} adresse e-mail invalide | {count} adresses e-mail invalides",
       "invitedMessage": "Une invitation a été envoyée à {emails} | Des invitations ont été envoyées à {emails}",

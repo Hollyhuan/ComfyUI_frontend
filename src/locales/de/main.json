@@ -189,6 +189,7 @@
     "attachmentNamesOverflow": "{names} und {count} weitere",
     "attachmentTooLarge": "{name} ist größer als {limit}",
     "attachmentTypeNotAccepted": "{name} ist kein Dateityp, den der Agent akzeptiert | {name} sind keine Dateitypen, die der Agent akzeptiert",
+    "attachmentUnreadable": "{name} konnte nicht gelesen werden. Speichern Sie die Datei auf Ihrem Gerät und hängen Sie sie dann erneut an.",
     "attachmentUnsupportedType": "{name} ist kein Dateityp, den der Agent akzeptiert. Entfernen Sie die Datei und versuchen Sie es mit einer anderen.",
     "attachmentUploadFailed": "{name} konnte nicht hochgeladen werden",
     "attachmentsAlreadyAdded": "{name} befindet sich bereits in der Asset-Ablage | {count} doppelte Assets übersprungen",
@@ -1012,6 +1013,7 @@
       "contactSupport": "Um Ihr Konto zu löschen, kontaktieren Sie bitte {email}",
       "deletedMessage": "Wir haben Sie abgemeldet und mit dem Löschen Ihrer Daten begonnen. Sie können sich nicht erneut bei diesem Konto anmelden.",
       "deletedTitle": "Ihr Konto wird gelöscht",
+      "desktopApp": "Sie können Ihr Konto nicht über die Desktop-App löschen. Öffnen Sie cloud.comfy.org in Ihrem Webbrowser, melden Sie sich an und gehen Sie dann zu Einstellungen > Konto.",
       "emailMismatch": "Diese E-Mail-Adresse stimmt nicht mit Ihrem Konto überein.",
       "failed": "Wir konnten Ihr Konto nicht löschen",
       "irreversible": "Dies kann nicht rückgängig gemacht werden.",
@@ -1990,6 +1992,7 @@
     "RESOLUTION_PREVIEW": "RESOLUTION_PREVIEW",
     "RETARGET_TASK_ID": "RETARGET_TASK_ID",
     "RIG_TASK_ID": "RIG_TASK_ID",
+    "RODIN_TASK_ID": "RODIN_TASK_ID",
     "RUNWAY_ALEPH2_KEYFRAME": "RUNWAY_ALEPH2_KEYFRAME",
     "RUNWAY_ALEPH2_PROMPT_IMAGE": "RUNWAY_ALEPH2_PROMPT_IMAGE",
     "SAM3D_BODY_MODEL": "SAM3D_BODY_MODEL",
@@ -4386,6 +4389,7 @@
     "Contact Support": "Support kontaktieren",
     "Convert Outputs of Selected Nodes to Named Links": "Outputs ausgewählter Nodes in benannte Verbindungen umwandeln",
     "Convert Selection to Subgraph": "Auswahl in Subgraph konvertieren",
+    "Convert Set/Get Nodes to Named Links": "Set/Get-Nodes in benannte Links umwandeln",
     "Copy": "Kopieren",
     "Custom Nodes (Legacy)": "Custom Nodes (Legacy)",
     "Custom Nodes Manager": "Custom-Node-Manager",
@@ -5265,6 +5269,7 @@
   },
   "projects": {
     "assetOpenError": "Dieses Element konnte nicht geöffnet werden",
+    "assetsVisibilityNotice": "Alle Personen mit Zugriff auf dieses Projekt können hier hochgeladene oder generierte Medien sehen.",
     "copy": {
       "copied": "In {project} kopiert",
       "copiedDescription": "{name} befindet sich jetzt in {project}. Das Original bleibt unverändert.",
@@ -5287,6 +5292,7 @@
       "title": "In Projekt kopieren"
     },
     "create": {
+      "buildNotAdded": "Projekt erstellt, aber der benutzerdefinierte Build konnte nicht hinzugefügt werden.",
       "created": "Projekt erstellt",
       "submit": "Projekt erstellen",
       "switchFailed": "Ihr Projekt ist bereit, aber wir konnten nicht zu ihm wechseln. Wählen Sie es oben im Projektmenü aus.",
@@ -5313,13 +5319,20 @@
       "unknown": "Etwas ist schiefgelaufen. Versuchen Sie es erneut."
     },
     "form": {
+      "customBuild": "Benutzerdefinierter Build",
+      "customBuildAdd": "Benutzerdefinierten Build hinzufügen",
+      "customBuildCloudHint": "Optional. Ausführungen können Comfy Cloud oder den Build dieses Projekts verwenden.",
+      "customBuildOwnHint": "Ausführungen in diesem Projekt verwenden nur dessen eigene Builds. Fügen Sie jetzt einen hinzu oder später über Deploy.",
+      "customBuildPending": "Ein benutzerdefinierter Build wird hinzugefügt, nachdem das Projekt erstellt wurde.",
+      "customBuildRemove": "Entfernen",
+      "customBuildRemoveLabel": "Benutzerdefinierten Build entfernen",
       "description": "Beschreibung",
       "descriptionPlaceholder": "Wofür ist dieses Projekt gedacht?",
       "members": "Mitglieder",
       "name": "Name",
       "namePlaceholder": "Ohne Titel",
       "runOn": "Ausführen auf",
-      "runOnOwn": "Nur auf eigenen Rechnern",
+      "runOnOwn": "Nur diesem Projekt hinzugefügte Builds",
       "runOnShared": "Comfy Cloud",
       "untitledDefault": "Ohne Titel {number}",
       "workspace": "Workspace"
@@ -5343,7 +5356,7 @@
       "invite": "Einladen",
       "noMatches": "Keine passenden Mitglieder",
       "owner": "Inhaber",
-      "ownersSeeOutputs": "Workspace-Inhaber können die Outputs der Mitglieder sehen.",
+      "ownersSeeOutputs": "Workspace-Inhaber können Projekt-Assets sehen.",
       "remove": "{name} entfernen",
       "roleFor": "Rolle für {name}",
       "roles": {
@@ -5485,7 +5498,7 @@
   },
   "rightSidePanel": {
     "addFavorite": "Favorit",
-    "addMissingItems": "Fehlende Elemente zum Build hinzufügen",
+    "addMissingItems": "Fügen Sie die fehlenden Elemente zum Build hinzu",
     "addMissingModelsToBuild": "Fehlende Modelle zum Build hinzufügen",
     "addModelsToBuild": "Fügen Sie diese Modelle zu {build} hinzu.",
     "addModelsToDeploymentBuild": "Fügen Sie diese Modelle zum Build von {deployment} hinzu.",
@@ -5883,6 +5896,9 @@
     "title": "ComfyUI wird gestartet",
     "troubleshoot": "Fehlerbehebung"
   },
+  "setGetConversion": {
+    "convertAll": "Set/Get-Nodes in benannte Links umwandeln"
+  },
   "settingsCategories": {
     "3D": "3D",
     "3DViewer": "3D-Viewer",
@@ -5987,6 +6003,7 @@
     "loadingTitle": "Workflow teilen",
     "mediaLabel": "{count} Mediendatei | {count} Mediendateien",
     "modelsLabel": "{count} Modell | {count} Modelle",
+    "noSavedVersion": "Dieser Workflow hat keine gespeicherte Version. Verwenden Sie „Speichern unter“, um ihn unter einem neuen Namen zu speichern, und versuchen Sie es dann erneut.",
     "privateAssetsDescription": "Ihr Workflow enthält private Modelle und/oder Mediendateien",
     "publishToHubTab": "Veröffentlichen",
     "publishedOn": "Veröffentlicht am {date}",
@@ -6203,6 +6220,8 @@
       "dirtyClose": "Die unten aufgeführten Dateien wurden geändert. Möchten Sie sie vor dem Schließen speichern?",
       "dirtyCloseAnyway": "Trotzdem schließen",
       "dirtyCloseHint": "Halten Sie Umschalt gedrückt, um ohne Nachfrage zu schließen",
+      "dirtyCloseReadOnly": "Sie haben keine Berechtigung, Änderungen an den unten aufgeführten Dateien zu speichern. Beim Schließen werden Ihre nicht gespeicherten Änderungen verworfen.",
+      "dirtyCloseReadOnlyTitle": "Ohne Speichern schließen?",
       "dirtyCloseTitle": "Änderungen speichern?",
       "renamedButBookmarksNotUpdated": "Workflow umbenannt, aber Ihre Lesezeichen konnten nicht aktualisiert werden",
       "status": {
@@ -7376,6 +7395,13 @@
         "body": "Ihre Zahlungsmethode wurde dreimal hintereinander abgelehnt. Aktualisieren Sie Ihre Zahlungsmethode und aktivieren Sie anschließend die automatische Aufladung wieder.",
         "title": "Automatisches Aufladen deaktiviert"
       },
+      "billingAddress": {
+        "action": "Rechnungsadresse aktualisieren",
+        "body": "Wir benötigen eine gültige Rechnungsadresse, um die Steuer auf Ihrer nächsten Rechnung zu berechnen.",
+        "openFailed": "Ihr Rechnungsprofil konnte nicht geöffnet werden. Versuchen Sie es erneut.",
+        "title": "Ihre Rechnungsadresse aktualisieren",
+        "updated": "Ihre Rechnungsadresse wurde aktualisiert."
+      },
       "ending": {
         "body": "Ihnen werden keine weiteren Kosten berechnet. Mitglieder behalten bis dahin vollen Zugriff. Setzen Sie Ihren Plan fort, um die gemeinsamen Credits Ihres Teams zu behalten.",
         "contactSales": "Vertrieb kontaktieren",
@@ -7669,6 +7695,7 @@
     },
     "inviteMember": "Mitglied einladen",
     "inviteMemberDialog": {
+      "alreadyInvitedOrMember": "{emails} ist bereits Mitglied oder hat eine ausstehende Einladung. | {emails} sind bereits Mitglieder oder haben ausstehende Einladungen.",
       "failedCount": "{count} Einladung konnte nicht gesendet werden. Versuchen Sie es erneut. | {count} Einladungen konnten nicht gesendet werden. Versuchen Sie es erneut.",
       "invalidEmailCount": "{count} ungültige E-Mail-Adresse | {count} ungültige E-Mail-Adressen",
       "invitedMessage": "Eine Einladung wurde an {emails} gesendet | Einladungen wurden an {emails} gesendet",

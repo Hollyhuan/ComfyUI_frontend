@@ -189,6 +189,7 @@
     "attachmentNamesOverflow": "{names}以及另外{count}个",
     "attachmentTooLarge": "{name} 大于 {limit}",
     "attachmentTypeNotAccepted": "{name}不是代理接受的文件类型 | {name}不是代理接受的文件类型",
+    "attachmentUnreadable": "无法读取 {name}。请将其保存到您的设备，然后重新附加。",
     "attachmentUnsupportedType": "{name}不是代理接受的文件类型。请将其移除后尝试其他文件。",
     "attachmentUploadFailed": "无法上传 {name}",
     "attachmentsAlreadyAdded": "{name} 已在资源托盘中 | 已跳过 {count} 个重复资源",
@@ -1012,6 +1013,7 @@
       "contactSupport": "如需删除您的账户，请联系 {email}",
       "deletedMessage": "我们已将您退出登录，并开始删除您的数据。您无法再次登录此账户。",
       "deletedTitle": "您的账户正在删除中",
+      "desktopApp": "您无法从桌面应用删除账户。请在网页浏览器中打开 cloud.comfy.org，登录后前往“设置”>“账户”。",
       "emailMismatch": "该电子邮件地址与您的账户不匹配。",
       "failed": "我们无法删除您的账户",
       "irreversible": "此操作无法撤销。",
@@ -1990,6 +1992,7 @@
     "RESOLUTION_PREVIEW": "RESOLUTION_PREVIEW",
     "RETARGET_TASK_ID": "重定向任务ID",
     "RIG_TASK_ID": "RIG_TASK_ID",
+    "RODIN_TASK_ID": "RODIN_TASK_ID",
     "RUNWAY_ALEPH2_KEYFRAME": "RUNWAY_ALEPH2_KEYFRAME",
     "RUNWAY_ALEPH2_PROMPT_IMAGE": "RUNWAY_ALEPH2_PROMPT_IMAGE",
     "SAM3D_BODY_MODEL": "SAM3D_BODY_MODEL",
@@ -4386,6 +4389,7 @@
     "Contact Support": "联系支持",
     "Convert Outputs of Selected Nodes to Named Links": "将所选节点的输出转换为命名连接",
     "Convert Selection to Subgraph": "将选中内容转换为子工作流",
+    "Convert Set/Get Nodes to Named Links": "将 Set/Get 节点转换为命名链接",
     "Copy": "复制",
     "Custom Nodes (Legacy)": "自定义节点（旧版）",
     "Custom Nodes Manager": "自定义节点管理器",
@@ -5265,6 +5269,7 @@
   },
   "projects": {
     "assetOpenError": "无法打开此项目",
+    "assetsVisibilityNotice": "所有有权访问此项目的人员都可以查看在此上传或生成的媒体。",
     "copy": {
       "copied": "已复制到 {project}",
       "copiedDescription": "{name} 现已位于 {project} 中。原件未更改。",
@@ -5287,6 +5292,7 @@
       "title": "复制到项目"
     },
     "create": {
+      "buildNotAdded": "项目已创建，但无法添加自定义构建。",
       "created": "项目已创建",
       "submit": "创建项目",
       "switchFailed": "你的项目已准备就绪，但我们无法切换到该项目。请从顶部的项目菜单中选择它。",
@@ -5313,13 +5319,20 @@
       "unknown": "出现问题。请重试。"
     },
     "form": {
+      "customBuild": "自定义构建",
+      "customBuildAdd": "添加自定义构建",
+      "customBuildCloudHint": "可选。运行可以使用 Comfy Cloud 或此项目的构建。",
+      "customBuildOwnHint": "此项目中的运行仅使用其自身的构建。现在添加一个，或稍后从“部署”中添加。",
+      "customBuildPending": "项目创建后将添加自定义构建。",
+      "customBuildRemove": "移除",
+      "customBuildRemoveLabel": "移除自定义构建",
       "description": "描述",
       "descriptionPlaceholder": "此项目用于什么？",
       "members": "成员",
       "name": "名称",
       "namePlaceholder": "未命名",
       "runOn": "运行于",
-      "runOnOwn": "仅限自有机器",
+      "runOnOwn": "仅限已添加到此项目的构建",
       "runOnShared": "Comfy Cloud",
       "untitledDefault": "未命名 {number}",
       "workspace": "工作区"
@@ -5343,7 +5356,7 @@
       "invite": "邀请",
       "noMatches": "没有匹配的成员",
       "owner": "所有者",
-      "ownersSeeOutputs": "工作区所有者可以查看成员的输出。",
+      "ownersSeeOutputs": "工作区所有者可以查看项目资源。",
       "remove": "移除 {name}",
       "roleFor": "{name} 的角色",
       "roles": {
@@ -5485,7 +5498,7 @@
   },
   "rightSidePanel": {
     "addFavorite": "收藏",
-    "addMissingItems": "将缺失项添加到构建版本",
+    "addMissingItems": "将缺失项目添加到构建中",
     "addMissingModelsToBuild": "将缺失的模型添加到构建中",
     "addModelsToBuild": "将这些模型添加到 {build}。",
     "addModelsToDeploymentBuild": "将这些模型添加到 {deployment} 的构建中。",
@@ -5883,6 +5896,9 @@
     "title": "启动 ComfyUI",
     "troubleshoot": "故障排除"
   },
+  "setGetConversion": {
+    "convertAll": "将 Set/Get 节点转换为命名链接"
+  },
   "settingsCategories": {
     "3D": "3D",
     "3DViewer": "3D查看器",
@@ -5987,6 +6003,7 @@
     "loadingTitle": "分享工作流",
     "mediaLabel": "{count} 个媒体文件",
     "modelsLabel": "{count} 个模型",
+    "noSavedVersion": "此工作流没有已保存的版本。请使用“另存为”以新名称保存，然后重试。",
     "privateAssetsDescription": "你的工作流包含私有模型和/或媒体文件",
     "publishToHubTab": "发布",
     "publishedOn": "发布于 {date}",
@@ -6203,6 +6220,8 @@
       "dirtyClose": "以下文件已被更改。您想在关闭之前保存它们吗？",
       "dirtyCloseAnyway": "仍然关闭",
       "dirtyCloseHint": "按住 Shift 关闭而不提示",
+      "dirtyCloseReadOnly": "您无权保存对以下文件的更改。关闭将丢弃您未保存的更改。",
+      "dirtyCloseReadOnlyTitle": "不保存并关闭？",
       "dirtyCloseTitle": "保存更改？",
       "renamedButBookmarksNotUpdated": "工作流已重命名，但无法更新你的书签",
       "status": {
@@ -7376,6 +7395,13 @@
         "body": "您的付款方式连续 3 次被拒绝。请更新付款方式，然后重新开启自动充值。",
         "title": "自动充值已关闭"
       },
+      "billingAddress": {
+        "action": "更新账单地址",
+        "body": "我们需要有效的账单地址，以便计算您下一张账单的税费。",
+        "openFailed": "无法打开您的账单资料。请重试。",
+        "title": "更新您的账单地址",
+        "updated": "您的账单地址已更新。"
+      },
       "ending": {
         "body": "您不会再被收费。成员在此之前仍可享有完整访问权限。恢复您的套餐以保留团队共享积分。",
         "contactSales": "联系销售",
@@ -7669,6 +7695,7 @@
     },
     "inviteMember": "邀请成员",
     "inviteMemberDialog": {
+      "alreadyInvitedOrMember": "{emails} 已经是成员或有待处理的邀请。|{emails} 已经是成员或有待处理的邀请。",
       "failedCount": "无法发送 {count} 个邀请，请重试。",
       "invalidEmailCount": "{count} 个无效邮箱地址",
       "invitedMessage": "已向 {emails} 发送邀请",

@@ -189,6 +189,7 @@
     "attachmentNamesOverflow": "{names}、ほか{count}件",
     "attachmentTooLarge": "{name} は {limit} を超えています",
     "attachmentTypeNotAccepted": "{name}はエージェントが受け付けるファイル形式ではありません | {name}はエージェントが受け付けるファイル形式ではありません",
+    "attachmentUnreadable": "{name} を読み込めませんでした。デバイスに保存してから、もう一度添付してください。",
     "attachmentUnsupportedType": "{name}はエージェントが受け付けるファイル形式ではありません。削除して別のファイルを試してください。",
     "attachmentUploadFailed": "{name} をアップロードできませんでした",
     "attachmentsAlreadyAdded": "{name} はすでにアセットトレイにあります | 重複するアセット {count} 件をスキップしました",
@@ -1012,6 +1013,7 @@
       "contactSupport": "アカウントを削除するには、{email} までご連絡ください",
       "deletedMessage": "サインアウトし、データの削除を開始しました。このアカウントには再度サインインできません。",
       "deletedTitle": "アカウントを削除しています",
+      "desktopApp": "Desktopアプリからはアカウントを削除できません。Webブラウザでcloud.comfy.orgを開いてサインインし、［設定］、［アカウント］に進んでください。",
       "emailMismatch": "そのメールアドレスはアカウントと一致しません。",
       "failed": "アカウントを削除できませんでした",
       "irreversible": "この操作は元に戻せません。",
@@ -1990,6 +1992,7 @@
     "RESOLUTION_PREVIEW": "RESOLUTION_PREVIEW",
     "RETARGET_TASK_ID": "リターゲットタスクID",
     "RIG_TASK_ID": "リグタスクID",
+    "RODIN_TASK_ID": "RODIN_TASK_ID",
     "RUNWAY_ALEPH2_KEYFRAME": "RUNWAY_ALEPH2_KEYFRAME",
     "RUNWAY_ALEPH2_PROMPT_IMAGE": "RUNWAY_ALEPH2_PROMPT_IMAGE",
     "SAM3D_BODY_MODEL": "SAM3D_BODY_MODEL",
@@ -4386,6 +4389,7 @@
     "Contact Support": "サポートに連絡",
     "Convert Outputs of Selected Nodes to Named Links": "選択したノードの出力を名前付きリンクに変換",
     "Convert Selection to Subgraph": "選択範囲をサブグラフに変換",
+    "Convert Set/Get Nodes to Named Links": "Set/Getノードを名前付きリンクに変換",
     "Copy": "コピー",
     "Custom Nodes (Legacy)": "カスタムノード（レガシー）",
     "Custom Nodes Manager": "カスタムノードマネージャ",
@@ -5265,6 +5269,7 @@
   },
   "projects": {
     "assetOpenError": "この項目を開けませんでした",
+    "assetsVisibilityNotice": "このプロジェクトにアクセスできる全員が、ここにアップロードまたは生成されたメディアを閲覧できます。",
     "copy": {
       "copied": "{project}にコピーしました",
       "copiedDescription": "{name} は現在 {project} にあります。元のワークフローは変更されません。",
@@ -5287,6 +5292,7 @@
       "title": "プロジェクトにコピー"
     },
     "create": {
+      "buildNotAdded": "プロジェクトは作成されましたが、カスタムビルドを追加できませんでした。",
       "created": "プロジェクトを作成しました",
       "submit": "プロジェクトを作成",
       "switchFailed": "プロジェクトの準備は完了しましたが、切り替えられませんでした。上部のプロジェクトメニューから選択してください。",
@@ -5313,13 +5319,20 @@
       "unknown": "問題が発生しました。もう一度お試しください。"
     },
     "form": {
+      "customBuild": "カスタムビルド",
+      "customBuildAdd": "カスタムビルドを追加",
+      "customBuildCloudHint": "任意。実行ではComfy Cloudまたはこのプロジェクトのビルドを使用できます。",
+      "customBuildOwnHint": "このプロジェクトでの実行には、このプロジェクト固有のビルドのみが使用されます。今すぐ追加するか、後で［デプロイ］から追加してください。",
+      "customBuildPending": "プロジェクトの作成後にカスタムビルドが追加されます。",
+      "customBuildRemove": "削除",
+      "customBuildRemoveLabel": "カスタムビルドを削除",
       "description": "説明",
       "descriptionPlaceholder": "このプロジェクトの目的は何ですか？",
       "members": "メンバー",
       "name": "名前",
       "namePlaceholder": "無題",
       "runOn": "実行環境",
-      "runOnOwn": "自分のマシンのみ",
+      "runOnOwn": "このプロジェクトに追加されたビルドのみ",
       "runOnShared": "Comfy Cloud",
       "untitledDefault": "無題 {number}",
       "workspace": "ワークスペース"
@@ -5343,7 +5356,7 @@
       "invite": "招待",
       "noMatches": "一致するメンバーはいません",
       "owner": "オーナー",
-      "ownersSeeOutputs": "ワークスペースの所有者は、メンバーの出力を確認できます。",
+      "ownersSeeOutputs": "ワークスペースの所有者はプロジェクトアセットを閲覧できます。",
       "remove": "{name}を削除",
       "roleFor": "{name}の役割",
       "roles": {
@@ -5883,6 +5896,9 @@
     "title": "ComfyUIを起動中",
     "troubleshoot": "トラブルシューティング"
   },
+  "setGetConversion": {
+    "convertAll": "Set/Getノードを名前付きリンクに変換"
+  },
   "settingsCategories": {
     "3D": "3D",
     "3DViewer": "3Dビューア",
@@ -5987,6 +6003,7 @@
     "loadingTitle": "ワークフローを共有",
     "mediaLabel": "{count} 件のメディアファイル",
     "modelsLabel": "{count} 件のモデル",
+    "noSavedVersion": "このワークフローには保存済みバージョンがありません。［名前を付けて保存］を使用して新しい名前で保存してから、もう一度お試しください。",
     "privateAssetsDescription": "ワークフローにはプライベートモデルやメディアファイルが含まれています",
     "publishToHubTab": "公開",
     "publishedOn": "{date} に公開",
@@ -6203,6 +6220,8 @@
       "dirtyClose": "以下のファイルが変更されました。閉じる前に保存しますか？",
       "dirtyCloseAnyway": "とにかく閉じる",
       "dirtyCloseHint": "Shiftキーを押しながら閉じると、プロンプトなしで閉じます",
+      "dirtyCloseReadOnly": "以下のファイルへの変更を保存する権限がありません。閉じると、未保存の変更は破棄されます。",
+      "dirtyCloseReadOnlyTitle": "保存せずに閉じますか？",
       "dirtyCloseTitle": "変更を保存しますか？",
       "renamedButBookmarksNotUpdated": "ワークフローの名前は変更されましたが、ブックマークを更新できませんでした",
       "status": {
@@ -7376,6 +7395,13 @@
         "body": "支払い方法が3回連続で拒否されました。支払い方法を更新してから、自動チャージを再度有効にしてください。",
         "title": "自動チャージがオフになりました"
       },
+      "billingAddress": {
+        "action": "請求先住所を更新",
+        "body": "次回の請求書にかかる税額を計算するには、有効な請求先住所が必要です。",
+        "openFailed": "請求プロファイルを開けませんでした。もう一度お試しください。",
+        "title": "請求先住所を更新",
+        "updated": "請求先住所が更新されました。"
+      },
       "ending": {
         "body": "今後請求されることはありません。それまではメンバーはすべての機能を引き続き利用できます。チームの共有クレジットを維持するには、プランを再開してください。",
         "contactSales": "営業に問い合わせる",
@@ -7669,6 +7695,7 @@
     },
     "inviteMember": "メンバーを招待",
     "inviteMemberDialog": {
+      "alreadyInvitedOrMember": "{emails} はすでにメンバーであるか、保留中の招待があります。 | {emails} はすでにメンバーであるか、保留中の招待があります。",
       "failedCount": "{count} 件の招待を送信できませんでした。再試行してください。",
       "invalidEmailCount": "{count} 件の無効なメールアドレス",
       "invitedMessage": "{emails} に招待を送信しました",
